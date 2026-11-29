@@ -26,7 +26,6 @@ A distributed, production-grade on-demand service marketplace backend engineered
 - [API Gateway & Endpoints Specification](#-api-gateway--endpoints-specification)
 - [Environment Configuration](#-environment-configuration)
 - [Local Development & Deployment Guide](#-local-development--deployment-guide)
-- [Resume / Portfolio Impact Bullets](#-resume--portfolio-impact-bullets)
 
 ---
 
@@ -413,19 +412,6 @@ npm run dev
 # 5. Access Interactive Swagger Docs
 open http://localhost:5001/api-docs
 ```
-
----
-
-## 💼 Resume / Portfolio Impact Bullets
-
-Use these tailored bullet points highlighting your work on this backend:
-
-* **Engineered a scalable multi-sided service marketplace backend** using **Node.js, Express, and MongoDB**, orchestrating 40+ modular RESTful endpoints serving customers, service partners, and administrators.
-* **Implemented real-time bidirectional communication** leveraging **Socket.io and Firebase Cloud Messaging (FCM)**, enabling low-latency peer-to-peer chat, image streaming, and live partner location tracking during active bookings.
-* **Designed a resilient multi-gateway payment architecture** integrating **Razorpay, PayU, and PhonePe** with cryptographic HMAC-SHA256 signature verification and double-entry transaction ledgers, ensuring 100% payment idempotency.
-* **Optimized dispatch logistics using Google Maps Distance Matrix API**, developing algorithmic proximity matching and dynamic travel fare calculations between customers and mobile service partners.
-* **Architected an automated document & asset pipeline** utilizing **AWS S3 SDK v3, Cloudinary CDN, and PDFKit**, automating tax invoice generation and asynchronous email delivery via Nodemailer.
-* **Hardened application security** by configuring stateless JWT authentication with role-based route guards (RBAC), Helmet security headers, payload rate limits, and SRV-level DNS resolution resilience.
 
 ---
 
